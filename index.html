@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Más Allá de la Línea - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div> <h1>Más Allá de la Línea</h1> <img src="./Imagen de tenis.jpg" alt="Podcast image"></div> 
+        <div>
+          <ul>
+            <a href="./index.html"><li>About us</li></a>
+            <a href="#podcast"><li>Podcast</li></a>
+            <a href="#episodes"><li>Episodes</li></a>
+            <a href="#login"><li>Create Account</li></a>
+            
+        
+
+            <img src="./Podcast logo.jpg.png" alt="Podcast image"></div>
+
+        </ul>
+    </div>
+    </header>
+    <main>
+        <section id="Synopsis">
+            <div>
+                <h2>Synopsis</h2>
+                <p>In this podcast, you will hear beyond the baseline about the physical, mental, and social benefits you could get of playing or starting to play tennis.</p>
+                <h2>Podcast</h2>
+            </div>
+            <div>
+               <h3>Más Allá de la Línea</h3>
+                
+
+            </div>
+
+        </section>
+
+
+        <section id="podcast"></section>
+        <section id="about"></section>
+        <section id="mission"></section>
+        <section id="episodes"></section>
+        <button id="load-podcast">Listen</button>
+        <section id="podcast"></section>
+
+
+        <script>
+        const podcastBtn = document.getElementById('load-podcast');
+        const podcastSection = document.getElementById('podcast');
+
+       podcastBtn.addEventListener('click', () => {
+     // This is the SoundCloud embed code
+     const soundCloudCode = `<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2180269011&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/masalladelalinea" title="Más Alla de la Línea" target="_blank" style="color: #cccccc; text-decoration: none;">Más Alla de la Línea</a> · <a href="https://soundcloud.com/masalladelalinea/podcast-mas-alla-de-la-linea" title="Podcast Mas Alla de la Linea" target="_blank" style="color: #cccccc; text-decoration: none;">Podcast Mas Alla de la Linea</a></div>`;
+    
+     // This puts the code inside your section
+     podcastSection.innerHTML = soundCloudCode;
+
+     // Optional: Hide the button after it's clicked
+     podcastBtn.style.display = 'none';
+     });
+     </script>
+
+         <section>
+             <div> Steve Arthur.
+                 Mail: steve.volkl@genuine.school</div>
+              
+
+          
+             <div>  Gregorio Martínez.
+                 Mail: gregorio.martinez@genuine.school</div>
+
+                 
+
+             <div> Alvaro José.
+                 Mail: alvaro.camargo@genuine.school</div>
+         </section>
+
+        
+
+    </main>
+    <footer></footer>
+
+</body>
+</html>

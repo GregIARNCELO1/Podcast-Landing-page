@@ -1,0 +1,40 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #DEE1E6FF;
+}
+body{
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+ul{
+    display: flex;
+    gap: 50px;
+}
+#welcome{
+    display: flex;
+}
+
+#welcome div{
+    width: 45%;
+}
+#welvome div img, #welcome div input{
+    width: 100%;
+}   
+
+#podcast iframe {
+    width: 100%;
+    height: 166px; /* This is the standard height for the SoundCloud mini-player */
+    border: none;
+}
+
+
+ 
+
+
+
+
+
+
+
